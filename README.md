@@ -22,6 +22,7 @@ Adds Extra Scrolls to the game for spells that are implemented but have not been
 - Thorn Whip
 - True Strike
 - Vicious Mockery
+- Bursting Sinew
 
 ## Level 1
 
@@ -79,6 +80,7 @@ Adds Extra Scrolls to the game for spells that are implemented but have not been
 - Spike Growth
 - Spiritual Weapon
 - Warding Bond
+- Shadow Blade
 
 ## Level 3
 
@@ -106,6 +108,7 @@ Adds Extra Scrolls to the game for spells that are implemented but have not been
 - Grasping Vine
 - Greater Invisibility
 - Guardian Of Faith
+- Staggering Smite
 
 ## Level 5
 
