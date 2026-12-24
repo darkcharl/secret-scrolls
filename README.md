@@ -306,6 +306,49 @@ School often matches the color, and it is not the first rule:
 
 The spell icon and the scroll wash are separate systems. Chill Touch’s icon is green and the scroll wash is also green. Phantasmal Killer’s icon is purple, while the scroll wash is dusty rose. Find Familiar’s icon is brown and the scroll wash is brown-gold. The scroll follows the wash rules above.
 
+A vanilla spell becomes a scroll by keeping the same drawing, then restyling it as glowing ink on a themed parchment. Both assets are 380×380. The spell icon is a square tile. The scroll icon is an unrolled parchment on a starfield.
+
+#### Transformations
+
+1. **Keep the drawing.** The scroll reuses the spell’s own symbol. Fireball keeps the same flame swirl, Chill Touch the same skeletal hand, Phantasmal Killer the same hooded figure, Silence the same concentric arcs, Healing Word the same cross plus surrounding runes, Blight the same dripping skull, Invisibility the same jagged figure, Darkness the same spiral strokes.
+2. **Drop the square field.** A spell icon sits on a full-bleed color field: orange for Fireball, green for Chill Touch, purple for Phantasmal Killer, teal for Healing Word, cyan for Ray of Frost, gold for Haste, lime for Acid Arrow. The scroll throws that field away. What remains is parchment, rollers, metal caps, and the starfield. The spell drawing is now a glyph sitting on the sheet, with wash showing around it.
+3. **Recolor the glyph to pale ink.** Spell glyphs are tinted by their icon. Fireball’s flame is yellow-gold. Chill Touch’s hand is mint. Healing Word’s cross is cyan. Ray of Frost’s snowflake is ice-blue. Acid Arrow is lime. Phantasmal Killer is pink-white. Silence is purple-white. On the scroll, most of those glyphs become pale cream, off-white, or pale gold. The wash carries the color. The drawing stays readable as light ink against a darker sheet. Darkness and Darkvision stay black, on a navy-gray wash. Silence is pale gold on a purple wash.
+4. **Scale the glyph into the parchment window.** The spell drawing fills most of the 380 square. On the scroll it is fitted into the unrolled sheet between the rollers, roughly centered, with wash left around the edges. The symbol stays large enough to read, and small enough that it sits on the parchment.
+5. **Warp the glyph to the parchment plane.** The spell icon is front-facing and upright. The scroll is seen at a slight angle: top roller, bottom roller, sheet leaning. The glyph follows that plane. Strokes lean with the sheet. Fireball, Lightning Bolt, Fog Cloud, Scorching Ray, and Sleep all show this: the same drawing, now sitting on the tilted parchment.
+6. **Keep the brush texture, then restyle it as ink.** Spell glyphs already have ragged brush edges, splatters, and small drips. The scroll keeps those contours. Fireball’s flame still has the same curl and flick. Chill Touch still has the same finger bones. Blight still has the same dripping skull. The strokes then read as glowing ink: a pale core, a soft halo, and longer drips that run down the parchment from tips. Fireball, Mage Armor, Grease, Sleep, Fog Cloud, Chromatic Orb, Flame Blade, Blight, Acid Arrow, and Ray of Frost all show those downward drips.
+7. **Rebuild glow and contrast for parchment.** A spell glyph glows in the icon’s own color against a matching field. A scroll glyph glows cream or white against a darker wash, so the symbol stays readable on the sheet. The halo is softer and more parchment-like than the spell icon’s neon edge.
+8. **Wash the parchment by scroll theme.** The wash often differs from the spell icon’s background. Armor of Agathys and Fire Shield (Warm) are the clearest cases: the spell art is cold or fire, and the scroll wash is gold because the spell is a defensive buff. Haste follows the same gold-buff rule even though its spell icon is orange. Chromatic Orb’s spell icon is muted brown, while the scroll is orange. Speak with Dead and Invisibility move from blue spell fields to dusty gray-blue utility washes. Flame Blade moves from a brown spell field to darker brown-gold.
+9. **Add scroll-only dressing.** Around the parchment the scroll adds spark orbs, wash drips from the sheet edges, rollers, metal caps, and the starfield. Spark color usually follows the wash. Silence’s sparks are purple. Fireball’s are orange. Healing Word’s are teal. Darkness’s are pale on navy-gray.
+
+#### Spell field vs scroll wash
+
+| Spell | Spell icon field | Scroll wash |
+|---|---|---|
+| Fireball | orange | orange |
+| Chill Touch | green | green |
+| Phantasmal Killer | purple | dusty rose |
+| Silence | purple | purple |
+| Armor of Agathys | orange | bright yellow-gold |
+| Fire Shield (Warm) | orange | bright yellow-gold |
+| Haste | orange | bright yellow-gold |
+| Chromatic Orb | muted brown | orange |
+| Sleet Storm | pink | dusty rose |
+| Speak with Dead | blue | dusty gray-blue |
+| Invisibility | blue | dusty gray-blue |
+| Flame Blade | brown | darker brown-gold |
+| Acid Arrow | lime | yellow-green |
+| Ray of Frost | cyan | cyan |
+| Healing Word | teal | teal |
+
+#### Transform exceptions
+
+- **Darkness** and **Darkvision** keep black glyphs on navy-gray parchment.
+- **Silence** uses a pale gold glyph on purple.
+- **Resurrection** is a unique glowing gold scroll object.
+- **Summon Quasit** is a unique portrait of the quasit.
+
+The spell stays recognizable because the drawing is the same. It reads as a scroll because the field, color, plane, glow, wash, and dressing all change.
+
 ### Missing Secret Scrolls analogs
 
 | Spell | Vanilla analog | Wash |
