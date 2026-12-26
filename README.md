@@ -160,7 +160,7 @@ Custom scroll art follows the vanilla wash system. The parchment, rollers, pale 
 6. Control and debuffs follow intent: enchantment charm/hold is pink-red, with darker wine and lighter dusty-rose washes; illusion, psychic, thunder, curse, and many transmutation locks are purple, with thunder more muted and curse more saturated.
 7. Utility, teleport, invisibility, and movement use dusty gray-blue. Darkness and Darkvision use darker navy-gray.
 
-Glyphs are pale cream or white and glow against the wash. Sparks and drips match the wash. Darkness and Darkvision use a navy-gray wash with a black glyph. Silence is purple with a pale gold glyph.
+Glyphs are pale cream or white and glow against the wash. Background drips and sparks match the wash. Spell drips share the glyph color. Darkness and Darkvision use a navy-gray wash with a black glyph. Silence is purple with a pale gold glyph.
 
 ### Color by role
 
@@ -314,11 +314,19 @@ A vanilla spell becomes a scroll by keeping the same drawing, then restyling it 
 2. **Drop the square field.** A spell icon sits on a full-bleed color field: orange for Fireball, green for Chill Touch, purple for Phantasmal Killer, teal for Healing Word, cyan for Ray of Frost, gold for Haste, lime for Acid Arrow. The scroll throws that field away. What remains is parchment, rollers, metal caps, and the starfield. The spell drawing is now a glyph sitting on the sheet, with wash showing around it.
 3. **Recolor the glyph to pale ink.** Spell glyphs are tinted by their icon. Fireball’s flame is yellow-gold. Chill Touch’s hand is mint. Healing Word’s cross is cyan. Ray of Frost’s snowflake is ice-blue. Acid Arrow is lime. Phantasmal Killer is pink-white. Silence is purple-white. On the scroll, most of those glyphs become pale cream, off-white, or pale gold. The wash carries the color. The drawing stays readable as light ink against a darker sheet. Darkness and Darkvision stay black, on a navy-gray wash. Silence is pale gold on a purple wash.
 4. **Scale the glyph into the parchment window.** The spell drawing fills most of the 380 square. On the scroll it is fitted into the unrolled sheet between the rollers, roughly centered, with wash left around the edges. The symbol stays large enough to read, and small enough that it sits on the parchment.
-5. **Warp the glyph to the parchment plane.** The spell icon is front-facing and upright. The scroll is seen at a slight angle: top roller, bottom roller, sheet leaning. The glyph follows that plane. Strokes lean with the sheet. Fireball, Lightning Bolt, Fog Cloud, Scorching Ray, and Sleep all show this: the same drawing, now sitting on the tilted parchment.
+5. **Warp the glyph to the parchment plane.** The spell icon is front-facing and upright. The scroll is seen at a slight angle: top roller, bottom roller, sheet leaning. The glyph follows that plane. Strokes lean with the sheet. Horizontal bars run parallel to the rollers. Vertical sides take the parchment’s slight bend. Fireball, Lightning Bolt, Fog Cloud, Scorching Ray, and Sleep all show this: the same drawing, now sitting on the tilted parchment.
 6. **Keep the brush texture, then restyle it as ink.** Spell glyphs already have ragged brush edges, splatters, and small drips. The scroll keeps those contours. Fireball’s flame still has the same curl and flick. Chill Touch still has the same finger bones. Blight still has the same dripping skull. The strokes then read as glowing ink: a pale core, a soft halo, and longer drips that run down the parchment from tips. Fireball, Mage Armor, Grease, Sleep, Fog Cloud, Chromatic Orb, Flame Blade, Blight, Acid Arrow, and Ray of Frost all show those downward drips.
 7. **Rebuild glow and contrast for parchment.** A spell glyph glows in the icon’s own color against a matching field. A scroll glyph glows cream or white against a darker wash, so the symbol stays readable on the sheet. The halo is softer and more parchment-like than the spell icon’s neon edge.
 8. **Wash the parchment by scroll theme.** The wash often differs from the spell icon’s background. Armor of Agathys and Fire Shield (Warm) are the clearest cases: the spell art is cold or fire, and the scroll wash is gold because the spell is a defensive buff. Haste follows the same gold-buff rule even though its spell icon is orange. Chromatic Orb’s spell icon is muted brown, while the scroll is orange. Speak with Dead and Invisibility move from blue spell fields to dusty gray-blue utility washes. Flame Blade moves from a brown spell field to darker brown-gold.
-9. **Add scroll-only dressing.** Around the parchment the scroll adds spark orbs, wash drips from the sheet edges, rollers, metal caps, and the starfield. Spark color usually follows the wash. Silence’s sparks are purple. Fireball’s are orange. Healing Word’s are teal. Darkness’s are pale on navy-gray.
+9. **Add scroll-only dressing.** Around the parchment the scroll adds spark orbs, background wash drips, rollers, metal caps, and the starfield. Spark color usually follows the wash. Silence’s sparks are purple. Fireball’s are orange. Healing Word’s are teal. Darkness’s are pale on navy-gray. Spell drips stay with the glyph restyle. Background drips stay with the wash.
+
+#### Parchment plane and glyph placement
+
+The parchment leans, and its sides have a slight bend through the center. The sheet is a bowed surface.
+
+Glyph strokes follow that surface. Horizontal bars run parallel to the top and bottom rollers. Vertical sides are slightly bent, following the parchment’s sides. Hold Person is the calibration case: the frame sits on the sheet, the top and bottom bars follow the rollers, and the left and right bars keep similar insets from the parchment edges.
+
+The glyph stays inside the sheet, with wash left around it. Both side insets stay comparable. The right stroke sits in from the parchment edge by about the same distance as the left stroke.
 
 #### Spell field vs scroll wash
 
@@ -348,6 +356,59 @@ A vanilla spell becomes a scroll by keeping the same drawing, then restyling it 
 - **Summon Quasit** is a unique portrait of the quasit.
 
 The spell stays recognizable because the drawing is the same. It reads as a scroll because the field, color, plane, glow, wash, and dressing all change.
+
+#### Glyph contour and source sparks
+
+Captured 2026-12-25 from the eight Secret Scrolls example spells.
+
+Drop the spell-icon glow first. Then keep the stroke character that remains in the source drawing.
+
+- If the source stroke is already a clean contour under the glow, keep that clean contour. Rays of Fire, Selûne’s Dream, and Ensnaring Shock are the calibration cases: taking the glow away leaves a strong contour.
+- If the source stroke already has ragged dry-brush edges, keep those ragged edges. Bursting Sinew, Shar’s Aegis, Shadow Blade, and Summon Quothe the Raven are the calibration cases.
+- Keep dots and sparks that are already painted in the original spell. On this set those source sparks are on Bursting Sinew, Shar’s Aegis, Shadow Blade, and Quothe the Raven. Shield of Faith, the Shar’s Aegis source icon, has both ragged edges and sparks.
+- Selûne’s Dream stars and Rays of Fire flame shards belong to the glyph itself, so those stay with the drawing.
+- Source sparks stay with the spell. The later scroll spark orbs are a separate dressing layer.
+- Exhort the Risen belongs with the clean-contour group. Restore missing source details on that contour: the wrist taper, the teeth drips on the skull jaw, and the two neck lines under the skull.
+
+Look at the source icon, discounting glow, to choose the extract. A clean stroke stays clean. A ragged stroke stays ragged. Do not smooth a ragged source and then try to paint the raggedness back later.
+
+#### Vanilla drips
+
+Captured 2026-12-26 from unfaded vanilla DDS RGB. The last gradient fade is stored in alpha, so drip color and length are read from the RGB parchment.
+
+Vanilla scrolls carry two drip families. Keep them separate.
+
+**Spell drips** share the spell color. On most scrolls that color is the pale cream or white glyph. On Darkness the glyph and its drips are black. These drips start from spell tips and lower strokes and run down the parchment. Fireball, Mage Armor, Grease, Sleep, Fog Cloud, Chromatic Orb, Flame Blade, Blight, Acid Arrow, and Ray of Frost show them clearly. Spell drips stay with the glyph restyle and are a later pass.
+
+**Background drips** share the wash color and usually run darker than the wash body. They start from prevalent dark spots where the darker wash color is concentrated, and sometimes from the lighter base wash. They look like extra oil leaving those spots. On the canvas they flow nearly straight down. They only bend when they reach the bottom roller, then they follow the roller’s arch. Lengths vary, and many run a long way down from those dark spots. Most stop on the parchment. Usually only one to three reach the bottom roller. When they do, they continue to different lengths along the roller, as if the oil found a path. Fireball, Cure Wounds, Blight, Aid, and Darkness are denser. Animal Friendship, Moonbeam, Flame Blade, and Find Familiar are thinner and fewer.
+
+A pale drip from a spell tip is a spell drip. A wash-colored drip from a wash spot is a background drip. Do not paint spell-colored drips as background wash drips, and do not paint background drips in the glyph color.
+
+Count background drips from the unfaded vanilla bottoms, and keep pale spell drips out of that count. An automated dark-pixel detector overcounts because it also catches wash shadow and roller shading. Visual bottoms are the check.
+
+Vanilla background drips are usually **3–5**. Denser scrolls reach about **5–7**. Sparse scrolls have **2–4**. A pass that puts 5–8 background drips on every scroll is too many.
+
+| Scroll | Background drips | Spell drips |
+|---|---|---|
+| Bless | about 5–6 | pale drips from the glyph |
+| Fireball | about 6–7 | about 3 pale drips from the fireball |
+| Cure Wounds | about 4 | 1–2 pale drips from the hands |
+| Chill Touch | about 4 | pale drips from the hand |
+| Lightning Bolt | about 5–6 | few |
+| Animal Friendship | about 3 | pale drips from the horse |
+| Bane | about 4 | pale drips from the glyph |
+| Find Familiar | about 4 | pale drips from the wings |
+| Greater Invisibility | about 3–4 | pale drips from the glyph |
+| Moonbeam | about 4–5 | 1 pale center drip |
+| Shield of Faith | about 4 | pale drips from the V |
+| Aid | about 4 | 1 pale center drip |
+| Healing Word | about 3–4 | pale drips from the text |
+| Blight | about 4 | pale drips from the glyph |
+| Darkness | about 4–5 navy drips | black drips from the swirls |
+| Mage Armor | about 0–1 | mostly pale drips from the armor |
+| Grease | about 2–3 | pale drips from the grease |
+| Sleep | about 4–5 | pale drips from the spikes |
+| Flame Blade | about 4 | pale drips from the blade |
 
 ### Missing Secret Scrolls analogs
 
