@@ -2,10 +2,13 @@
 
 Adds Extra Scrolls to the game for spells that are implemented but have not been added as scrolls to the game or the scrolls are missing proper graphics.
 
+More scrolls, including Find Familiar, Banishing Smite and Power Word Kill, are in Secret Scrolls Extended.
+
 ## Cantrips
 
 - Acid Splash
 - Blade Ward
+- Booming Blade
 - Dancing Lights
 - Eldritch Blast
 - Friends
@@ -16,10 +19,11 @@ Adds Extra Scrolls to the game for spells that are implemented but have not been
 - Poison Spray
 - Produce Flame
 - Resistance
-- Sacred  Flame
+- Sacred Flame
 - Shillelagh
 - Thaumaturgy
 - Thorn Whip
+- Toll the Dead
 - True Strike
 - Vicious Mockery
 - Bursting Sinew
@@ -42,8 +46,6 @@ Adds Extra Scrolls to the game for spells that are implemented but have not been
 - Entangle
 - Expeditious Retreat
 - Faerie Fire
-- Find Familiar (Imp)
-- Find Familiar (Quasit)
 - Goodberry
 - Guiding Bolt
 - Hail of Thorns
@@ -101,9 +103,9 @@ Adds Extra Scrolls to the game for spells that are implemented but have not been
 
 ## Level 4
 
-- Arcane Eye
 - Conjure Woodland Beings
 - Death Ward
+- Dominate Beast
 - Freedom Of Movement
 - Grasping Vine
 - Greater Invisibility
@@ -112,12 +114,8 @@ Adds Extra Scrolls to the game for spells that are implemented but have not been
 
 ## Level 5
 
-- Art Of War
-- Banishing Smite
 - Contagion
-- Danse Macabre
 - Destructive Wave
-- Dethrone
 - Dispel Evil And Good
 - Flame Strike
 - Greater Restoration
@@ -129,19 +127,9 @@ Adds Extra Scrolls to the game for spells that are implemented but have not been
 - Arcane Gate
 - Blade Barrier
 - Create Undead
-- Flesh to Gold
 - Harm
 - Heal
 - Heroes Feast
 - Planar Ally
-- True Seeing
 - Wall Of Thorns
 - Wind Walk
-
-## Level 7
-
-- Finger Of Death
-
-## Level 9
-
-- Power Word Kill
