@@ -4,6 +4,17 @@ Adds Extra Scrolls to the game for spells that are implemented but have not been
 
 More scrolls, including Find Familiar, Banishing Smite and Power Word Kill, are in Secret Scrolls Extended.
 
+## Game scrolls you can now find
+
+These scrolls are in the base game, but random loot and traders never offered them. With this mod they can turn up like any other scroll of their level:
+
+- Enhance Leap (level 1)
+- Find Familiar (level 1)
+- Longstrider (level 1)
+- Arcane Lock (level 2)
+- Phantasmal Force (level 2)
+- Resilient Sphere (level 4)
+
 ## Cantrips
 
 - Acid Splash
