@@ -4,6 +4,14 @@ Adds Extra Scrolls to the game for spells that are implemented but have not been
 
 More scrolls, including Find Familiar, Banishing Smite and Power Word Kill, are in Secret Scrolls Extended.
 
+## Which versions go together
+
+Secret Scrolls and its add-ons (Extended, Unlocked, Chest, GameScrolls and TutorialChest) belong together when the first three numbers of their versions match. For example, 6.3.1.1 and 6.3.1.4 go together, but 6.3.1.1 and 6.4.0.0 do not. The last number only changes for a small fix to a single mod.
+
+When you update one of them to a new set, update the others too.
+
+Reactions is deprecated and only kept for compatibility. It does not follow these numbers.
+
 ## Game scrolls you can now find
 
 These scrolls are in the base game, but random loot and traders never offered them. With this mod they can turn up like any other scroll of their level:
