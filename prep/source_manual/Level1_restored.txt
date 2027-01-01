@@ -1,2 +1,0 @@
-Target_AnimalFriendship
-Target_Goodberry

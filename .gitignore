@@ -1,1 +1,3 @@
 release/*.zip
+prep/
+__pycache__/
